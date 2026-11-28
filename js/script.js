@@ -1,7 +1,7 @@
 
 // Hero Section Typed.js
 var typed = new Typed('#typed', {
-    strings: ['Software Engineer (.NET)', 'Having 4+ Years of Experience', 'BSCS Graduate', 'Desktop and Web Application Developer'],
+    strings: ['a Software Engineer (.NET)', 'Having 4+ Years of Experience', 'BSCS Graduate', 'Desktop and Web Application Developer'],
     backSpeed: 50,
     typeSpeed: 50,
     smartBackspace: true,
